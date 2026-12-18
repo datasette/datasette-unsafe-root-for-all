@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "datasette-unsafe-root-for-all"
-version = "0.1"
+version = "0.1a0"
 description = "Extremely unsafe plugin: every Datasette visitor is treated as the root user"
 readme = "README.md"
 authors = [{name = "Simon Willison"}]
