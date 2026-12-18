@@ -10,10 +10,10 @@
 
 ## Installation
 
-This plugin requires Python 3.11 or later and Datasette 1.0a40 or later. Install it from GitHub in the same environment as Datasette.
+This plugin requires Python 3.11 or later and Datasette 1.0a40 or later. Install it from [PyPI](https://pypi.org/project/datasette-unsafe-root-for-all/) in the same environment as Datasette.
 
 ```bash
-datasette install git+https://github.com/datasette/datasette-unsafe-root-for-all.git
+datasette install datasette-unsafe-root-for-all
 ```
 
 The plugin takes effect when Datasette starts. It requires no configuration.
