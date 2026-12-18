@@ -22,7 +22,7 @@ jobs:
         cache: pip
         cache-dependency-path: pyproject.toml
     - name: Install dependencies
-      run: pip install '.[test]'
+      run: pip install . --group dev
     - name: Run tests
       run: pytest
   deploy:

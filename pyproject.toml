@@ -24,8 +24,8 @@ CI = "https://github.com/datasette/datasette-unsafe-root-for-all/actions"
 [project.entry-points.datasette]
 unsafe_root_for_all = "datasette_unsafe_root_for_all"
 
-[project.optional-dependencies]
-test = ["pytest", "pytest-asyncio"]
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "strict"

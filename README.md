@@ -20,9 +20,8 @@ The plugin takes effect when Datasette starts. It requires no configuration.
 
 ## Development
 
-Run the tests with `uv`.
+Run the tests from the repository root with `uv`.
 
 ```bash
-cd datasette-unsafe-root-for-all
-uv run --no-project --with '.[test]' pytest
+uv run pytest
 ```
